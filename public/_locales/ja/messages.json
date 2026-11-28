@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "EPUB リーダー by Palingo",
+    "description": "Extension name in the store and the browser."
+  },
+  "extDescription": {
+    "message": "EPUB の本をお使いのデバイスですぐに開けます。全文検索、しおり、ハイライト、メモの書き出しに対応。アカウント不要、アップロード不要。",
+    "description": "Store description, 132 characters maximum."
+  },
+  "menuOpenLink": {
+    "message": "EPUB リーダーで開く",
+    "description": "Context menu entry on a link."
+  }
+}

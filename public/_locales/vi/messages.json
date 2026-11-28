@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Trình đọc EPUB của Palingo",
+    "description": "Extension name in the store and the browser."
+  },
+  "extDescription": {
+    "message": "Mở sách EPUB ngay trên thiết bị. Tìm kiếm, dấu trang, đánh dấu, xuất ghi chú. Không cần tài khoản, không tải lên.",
+    "description": "Store description, 132 characters maximum."
+  },
+  "menuOpenLink": {
+    "message": "Mở bằng Trình đọc EPUB",
+    "description": "Context menu entry on a link."
+  }
+}

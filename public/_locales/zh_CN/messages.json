@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "EPUB 阅读器 · Palingo 出品",
+    "description": "Extension name in the store and the browser."
+  },
+  "extDescription": {
+    "message": "在本机即时打开 EPUB 电子书。支持全书搜索、书签、高亮和笔记导出。无需账号，无需上传。",
+    "description": "Store description, 132 characters maximum."
+  },
+  "menuOpenLink": {
+    "message": "用 EPUB 阅读器打开",
+    "description": "Context menu entry on a link."
+  }
+}

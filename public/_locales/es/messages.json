@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Lector EPUB de Palingo",
+    "description": "Extension name in the store and the browser."
+  },
+  "extDescription": {
+    "message": "Abre libros EPUB al instante en tu dispositivo. Búsqueda, marcadores, resaltados y exportación de notas. Sin cuenta ni subidas.",
+    "description": "Store description, 132 characters maximum."
+  },
+  "menuOpenLink": {
+    "message": "Abrir en el Lector EPUB",
+    "description": "Context menu entry on a link."
+  }
+}

@@ -1,0 +1,38 @@
+title: Bienvenue dans le Lecteur EPUB
+cover: Bienvenue dans|le Lecteur EPUB
+author: Palingo
+contents: Sommaire
+
+# reading | Lecture
+
+Ce petit livre montre comment fonctionne le lecteur. Tout se passe sur votre appareil : vos livres ne sont jamais envoyés, et vous n’avez besoin d’aucun compte.
+
+Pour tourner la page, appuyez sur la flèche gauche ou droite ou sur Espace, ou cliquez sur le côté gauche ou droit de la page. La molette de la souris et le pavé tactile permettent aussi de tourner les pages.
+
+Ouvrez Aa dans la barre du haut pour changer le thème, la police, la taille du texte, l’interligne et les marges. Choisissez Défilement si vous préférez faire défiler un chapitre. Le lecteur garde votre position dans chaque livre.
+
+# search | Recherche et signets
+
+Appuyez sur / ou cliquez sur la loupe pour chercher dans tout le livre. Les résultats sont groupés par chapitre. Appuyez sur Entrée pour aller au résultat suivant.
+
+Appuyez sur B pour mettre un signet sur une page. Un ruban doré marque la page. Appuyez sur T pour ouvrir le sommaire ; vos signets et vos surlignages s’y trouvent aussi.
+
+Appuyez sur ? à tout moment pour voir tous les raccourcis clavier.
+
+# highlights | Surlignages et notes
+
+Sélectionnez du texte pour le surligner dans l’une des quatre couleurs.[^1] Choisissez Note pour écrire une idée à côté du passage. Cliquez sur un surlignage pour changer sa couleur ou le supprimer.
+
+Ouvrez le menu Plus et choisissez Exporter les notes. Vous obtenez vos surlignages, vos notes et vos signets dans un fichier Markdown, à télécharger ou à copier.
+
+Pour les conseils de recherche, revenez à [Recherche et signets](#search).
+
+[^1]: Ceci est une note de bas de page. Les notes de bas de page s’ouvrent dans une petite fenêtre : vous ne perdez pas votre place.
+
+# translate | Traduire avec Palingo
+
+Palingo est une application web distincte pour lire des livres dans une autre langue. Elle peut traduire un livre entier et garder l’original à côté de la traduction.
+
+Pour l’utiliser, cliquez sur Traduire dans la barre du haut ou [ouvrez Palingo](palingo). Palingo s’ouvre dans un nouvel onglet, et vous y ajoutez le livre. Ce lecteur n’envoie rien à Palingo.
+
+Bonne lecture.

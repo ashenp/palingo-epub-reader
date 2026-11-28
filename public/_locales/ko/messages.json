@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "EPUB 리더 by Palingo",
+    "description": "Extension name in the store and the browser."
+  },
+  "extDescription": {
+    "message": "EPUB 책을 기기에서 바로 엽니다. 검색, 책갈피, 하이라이트, 메모 내보내기. 계정도 업로드도 필요 없습니다.",
+    "description": "Store description, 132 characters maximum."
+  },
+  "menuOpenLink": {
+    "message": "EPUB 리더로 열기",
+    "description": "Context menu entry on a link."
+  }
+}

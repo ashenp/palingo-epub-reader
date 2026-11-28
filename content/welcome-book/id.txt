@@ -1,0 +1,38 @@
+title: Selamat datang di Pembaca EPUB
+cover: Selamat datang di|Pembaca EPUB
+author: Palingo
+contents: Daftar isi
+
+# reading | Membaca
+
+Buku singkat ini menunjukkan cara kerja pembaca. Semuanya terjadi di perangkat Anda: buku Anda tidak pernah diunggah dan Anda tidak perlu akun.
+
+Untuk membalik halaman, tekan tombol panah kiri, panah kanan, atau Spasi, atau klik sisi kiri maupun kanan halaman. Roda mouse atau trackpad juga dapat membalik halaman.
+
+Buka Aa di bilah atas untuk mengubah tema, font, ukuran teks, jarak baris, dan margin. Pilih Gulir jika Anda lebih suka menggulir bab. Pembaca menyimpan posisi Anda di setiap buku.
+
+# search | Pencarian dan penanda
+
+Tekan / atau klik ikon kaca pembesar untuk mencari di seluruh buku. Hasil dikelompokkan per bab. Tekan Enter untuk menuju hasil berikutnya.
+
+Tekan B untuk menandai halaman. Pita emas akan memberi tanda pada halaman tersebut. Tekan T untuk membuka daftar isi; penanda dan sorotan Anda juga ada di sana.
+
+Tekan ? kapan saja untuk melihat semua pintasan keyboard.
+
+# highlights | Sorotan dan catatan
+
+Pilih teks untuk menyorotnya dengan salah satu dari empat warna.[^1] Pilih Catatan untuk menulis pemikiran Anda di samping bagian tersebut. Klik sorotan untuk mengubah warnanya atau menghapusnya.
+
+Buka menu Lainnya lalu pilih Ekspor catatan. Anda akan mendapatkan sorotan, catatan, dan penanda dalam satu file Markdown yang dapat diunduh atau disalin.
+
+Untuk tips pencarian, kembali ke [Pencarian dan penanda](#search).
+
+[^1]: Ini adalah catatan kaki. Catatan kaki terbuka di jendela kecil sehingga posisi baca Anda tidak berpindah.
+
+# translate | Terjemahkan dengan Palingo
+
+Palingo adalah aplikasi web terpisah untuk membaca buku dalam bahasa lain. Palingo dapat menerjemahkan seluruh buku dan menampilkan teks asli di samping terjemahannya.
+
+Untuk memakainya, klik Terjemahkan di bilah atas atau [buka Palingo](palingo). Palingo terbuka di tab baru dan Anda menambahkan buku di sana. Pembaca ini tidak mengirim apa pun ke Palingo.
+
+Selamat membaca.

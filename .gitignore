@@ -1,0 +1,12 @@
+node_modules/
+.output/
+.wxt/
+build/
+dist/
+test-results/
+playwright-report/
+blob-report/
+coverage/
+*.log
+.DS_Store
+public/welcome/

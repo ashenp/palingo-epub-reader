@@ -1,0 +1,355 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens (SPEC section 6.2). Components use these tokens only.
+ * `data-theme` on <html> switches the colour set: paper, sepia, night, black.
+ *
+ * Contrast corrections (SPEC 6.2 requires 4.5:1 for UI text, 7:1 for book text,
+ * and 4.5:1 for text under a highlight):
+ *   paper muted        #6D7583 -> #656C79  (was 4.29:1 on page, 4.08:1 on wash)
+ *   paper accent-text  #9A7030 -> #8B652B  (was 4.10:1 on page, 3.89:1 on wash)
+ *   sepia muted        #7A6A50 -> #6E5F48  (was 4.22:1 on page, 3.97:1 on wash)
+ *   night body         #D6D2C8 -> #DCD9D0  (was 4.32:1 under a gold highlight)
+ *   black body         #BDB9B0 -> #C1BDB5  (was 4.41:1 under a gold highlight)
+ */
+
+@theme {
+  --color-*: initial;
+  --color-page: #f7f6f2;
+  --color-paper: #fffefa;
+  --color-wash: #f3f0e8;
+  --color-line: #dedbd3;
+  --color-line-strong: #c8c1b2;
+  --color-ink: #102b51;
+  --color-body: #1c2433;
+  --color-muted: #656c79;
+  --color-primary: #12305a;
+  --color-on-primary: #fffefa;
+  --color-accent: #d2ad68;
+  --color-accent-text: #8b652b;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Highlight fills. */
+  --color-hl-gold: #f2d58a;
+  --color-hl-rose: #f4b8b0;
+  --color-hl-sage: #bfd9b4;
+  --color-hl-sky: #b5d3ee;
+  /* Text on a highlight fill in the UI (search marks); fixed in every theme. */
+  --color-on-highlight: #1c2433;
+
+  /* Generated covers (SPEC 6.5). Fixed in every theme. */
+  --color-cover-navy: #12305a;
+  --color-cover-green: #1f3b2f;
+  --color-cover-oxblood: #4a1f24;
+  --color-cover-ink: #f7f6f2;
+  --color-cover-gold: #d2ad68;
+
+  /* The Palingo mark. */
+  --color-mark-tile: #12305a;
+  --color-mark-gold: #dbaf63;
+  --color-mark-light: #f7f6f2;
+
+  --font-*: initial;
+  --font-ui: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Newsreader Variable", Georgia, "Times New Roman", serif;
+
+  --text-*: initial;
+  --text-meta: 13px;
+  --text-meta--line-height: 18px;
+  --text-menu: 14px;
+  --text-menu--line-height: 20px;
+  --text-dialog: 16px;
+  --text-dialog--line-height: 24px;
+  --text-cover-author: 11px;
+  --text-cover-author--line-height: 14px;
+  --text-book-title: 15px;
+  --text-book-title--line-height: 20px;
+  --text-continue-title: 28px;
+  --text-continue-title--line-height: 34px;
+  --text-shelf-title: 32px;
+  --text-shelf-title--line-height: 40px;
+  --text-tiny: 11px;
+  --text-tiny--line-height: 14px;
+
+  --radius-*: initial;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  --shadow-*: initial;
+  --shadow-1: 0 1px 2px rgb(var(--shadow-rgb) / 4%);
+  --shadow-2: 0 1px 2px rgb(var(--shadow-rgb) / 4%), 0 16px 40px -24px rgb(var(--shadow-rgb) / 22%);
+  --shadow-3: 0 2px 4px rgb(var(--shadow-rgb) / 6%), 0 24px 48px -16px rgb(var(--shadow-rgb) / 28%);
+
+  --ease-*: initial;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --shadow-rgb: 16 43 81;
+  --dur-fast: 150ms;
+  --dur-panel: 250ms;
+  --dur-dialog: 350ms;
+  --move: 1;
+  --bar-material: color-mix(in srgb, var(--color-paper) 88%, transparent);
+  color-scheme: light;
+}
+
+[data-theme="paper"] {
+  --color-page: #f7f6f2;
+  --color-paper: #fffefa;
+  --color-wash: #f3f0e8;
+  --color-line: #dedbd3;
+  --color-line-strong: #c8c1b2;
+  --color-ink: #102b51;
+  --color-body: #1c2433;
+  --color-muted: #656c79;
+  --color-primary: #12305a;
+  --color-on-primary: #fffefa;
+  --color-accent: #d2ad68;
+  --color-accent-text: #8b652b;
+  --shadow-rgb: 16 43 81;
+  color-scheme: light;
+}
+
+[data-theme="sepia"] {
+  --color-page: #efe6d2;
+  --color-paper: #f6eedc;
+  --color-wash: #eadfc8;
+  --color-line: #d8cbb0;
+  --color-line-strong: #c2b291;
+  --color-ink: #3b2f1e;
+  --color-body: #3b2f1e;
+  --color-muted: #6e5f48;
+  --color-primary: #12305a;
+  --color-on-primary: #fffefa;
+  --color-accent: #b98a3a;
+  --color-accent-text: #7f5a1f;
+  --shadow-rgb: 59 47 30;
+}
+
+[data-theme="night"] {
+  --color-page: #0c1626;
+  --color-paper: #0f1b2d;
+  --color-wash: #16263e;
+  --color-line: #24344d;
+  --color-line-strong: #34476a;
+  --color-ink: #e8e4da;
+  --color-body: #dcd9d0;
+  --color-muted: #9aa3b2;
+  --color-primary: #f7f6f2;
+  --color-on-primary: #12305a;
+  --color-accent: #d2ad68;
+  --color-accent-text: #d2ad68;
+  --shadow-rgb: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme="black"] {
+  --color-page: #000000;
+  --color-paper: #000000;
+  --color-wash: #111111;
+  --color-line: #1f1f1f;
+  --color-line-strong: #2e2e2e;
+  --color-ink: #d9d5cb;
+  --color-body: #c1bdb5;
+  --color-muted: #8c8a84;
+  --color-primary: #f7f6f2;
+  --color-on-primary: #12305a;
+  --color-accent: #d2ad68;
+  --color-accent-text: #d2ad68;
+  --shadow-rgb: 0 0 0;
+  color-scheme: dark;
+}
+
+/* Serif and sans stacks for Chinese, Japanese, and Korean use system fonts. */
+:root:lang(zh-CN) {
+  --font-ui: "Inter Variable", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-display: "Newsreader Variable", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+}
+:root:lang(zh-TW) {
+  --font-ui: "Inter Variable", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+  --font-display: "Newsreader Variable", "Songti TC", "PMingLiU", "Noto Serif CJK TC", serif;
+}
+:root:lang(ja) {
+  --font-ui:
+    "Inter Variable", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP",
+    sans-serif;
+  --font-display: "Newsreader Variable", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+}
+:root:lang(ko) {
+  --font-ui: "Inter Variable", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+  --font-display: "Newsreader Variable", "AppleMyungjo", "Batang", "Noto Serif CJK KR", serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 100ms;
+    --dur-panel: 100ms;
+    --dur-dialog: 100ms;
+    --move: 0;
+  }
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  html {
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    min-width: 360px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  button,
+  [role="button"],
+  [role="menuitem"],
+  [role="tab"],
+  [role="option"] {
+    cursor: default;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  }
+  @media (forced-colors: active) {
+    :focus-visible {
+      outline: 2px solid Highlight;
+    }
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility small-caps {
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.06em;
+  /* Chinese, Japanese, and Korean have no small capitals. */
+  &:is(:lang(zh), :lang(ja), :lang(ko)) {
+    font-variant-caps: normal;
+    letter-spacing: 0.02em;
+  }
+}
+
+@utility bar-material {
+  background: var(--bar-material);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  @media (forced-colors: active) {
+    background: Canvas;
+  }
+}
+
+@utility transition-quick {
+  transition-duration: var(--dur-fast);
+  transition-timing-function: var(--ease-out);
+}
+
+@utility transition-panel {
+  transition-duration: var(--dur-panel);
+  transition-timing-function: var(--ease-out);
+}
+
+/* Radix enter and exit animations: transform and opacity only. */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(calc(6px * var(--move))) scale(calc(1 - 0.02 * var(--move)));
+  }
+}
+@keyframes slide-in-left {
+  from {
+    opacity: calc(1 - var(--move));
+    transform: translateX(calc(-100% * var(--move)));
+  }
+}
+@keyframes slide-out-left {
+  to {
+    opacity: calc(1 - var(--move));
+    transform: translateX(calc(-100% * var(--move)));
+  }
+}
+@keyframes indeterminate {
+  from {
+    transform: translateX(calc(-100% * var(--move)));
+    opacity: calc(1 - 0.5 * (1 - var(--move)));
+  }
+  to {
+    transform: translateX(calc(300% * var(--move)));
+    opacity: calc(0.5 + 0.5 * var(--move));
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(calc(1 - 0.04 * var(--move)));
+  }
+}
+
+@utility animate-dialog {
+  &[data-state="open"] {
+    animation: rise-in var(--dur-dialog) var(--ease-out);
+  }
+  &[data-state="closed"] {
+    animation: fade-out var(--dur-fast) var(--ease-out);
+  }
+}
+@utility animate-overlay {
+  &[data-state="open"] {
+    animation: fade-in var(--dur-dialog) var(--ease-out);
+  }
+  &[data-state="closed"] {
+    animation: fade-out var(--dur-fast) var(--ease-out);
+  }
+}
+@utility animate-popover {
+  &[data-state="open"] {
+    animation: pop-in var(--dur-fast) var(--ease-out);
+  }
+  &[data-state="closed"] {
+    animation: fade-out var(--dur-fast) var(--ease-out);
+  }
+}
+@utility animate-panel {
+  &[data-state="open"] {
+    animation: slide-in-left var(--dur-panel) var(--ease-out);
+  }
+  &[data-state="closed"] {
+    animation: slide-out-left var(--dur-panel) var(--ease-out);
+  }
+}

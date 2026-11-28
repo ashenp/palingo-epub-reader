@@ -1,0 +1,38 @@
+title: Boas-vindas ao Leitor de EPUB
+cover: Boas-vindas ao|Leitor de EPUB
+author: Palingo
+contents: Sumário
+
+# reading | Leitura
+
+Este livro curto mostra como o leitor funciona. Tudo acontece no seu dispositivo: seus livros nunca são enviados, e você não precisa de conta.
+
+Para virar a página, pressione a seta para a esquerda ou para a direita ou a barra de espaço, ou clique no lado esquerdo ou direito da página. A roda do mouse e o trackpad também viram as páginas.
+
+Abra Aa na barra superior para mudar o tema, a fonte, o tamanho do texto, a altura da linha e as margens. Escolha Rolagem se preferir rolar o capítulo. O leitor salva a sua posição em cada livro.
+
+# search | Pesquisa e marcadores
+
+Pressione / ou clique na lupa para pesquisar no livro inteiro. Os resultados são agrupados por capítulo. Pressione Enter para ir ao próximo resultado.
+
+Pressione B para marcar uma página. Uma fita dourada marca a página. Pressione T para abrir o sumário; seus marcadores e destaques também ficam lá.
+
+Pressione ? a qualquer momento para ver todos os atalhos de teclado.
+
+# highlights | Destaques e notas
+
+Selecione um texto para destacá-lo em uma de quatro cores.[^1] Escolha Nota para escrever uma ideia ao lado do trecho. Clique em um destaque para mudar a cor ou excluí-lo.
+
+Abra o menu Mais e escolha Exportar notas. Você recebe seus destaques, notas e marcadores em um arquivo Markdown, para baixar ou copiar.
+
+Para as dicas de pesquisa, volte para [Pesquisa e marcadores](#search).
+
+[^1]: Esta é uma nota de rodapé. As notas de rodapé abrem em uma janela pequena, para você não perder a sua posição.
+
+# translate | Traduzir com o Palingo
+
+O Palingo é um app web separado para ler livros em outro idioma. Ele traduz um livro inteiro e mantém o original ao lado da tradução.
+
+Para usar, clique em Traduzir na barra superior ou [abra o Palingo](palingo). O Palingo abre em uma nova aba, e você adiciona o livro lá. Este leitor não envia nada ao Palingo.
+
+Boa leitura.

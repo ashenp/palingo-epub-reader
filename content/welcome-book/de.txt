@@ -1,0 +1,38 @@
+title: Willkommen im EPUB-Reader
+cover: Willkommen im|EPUB-Reader
+author: Palingo
+contents: Inhalt
+
+# reading | Lesen
+
+Dieses kurze Buch zeigt, wie der Reader funktioniert. Alles geschieht auf Ihrem Gerät: Ihre Bücher werden nie hochgeladen, und Sie brauchen kein Konto.
+
+Zum Umblättern drücken Sie die linke oder rechte Pfeiltaste oder die Leertaste, oder klicken Sie links oder rechts auf die Seite. Auch das Mausrad und das Trackpad blättern um.
+
+Öffnen Sie Aa in der oberen Leiste, um Design, Schrift, Schriftgröße, Zeilenabstand und Ränder zu ändern. Wählen Sie Scrollen, wenn Sie durch ein Kapitel scrollen möchten. Der Reader merkt sich Ihre Stelle in jedem Buch.
+
+# search | Suche und Lesezeichen
+
+Drücken Sie / oder klicken Sie auf die Lupe, um im ganzen Buch zu suchen. Die Ergebnisse sind nach Kapiteln gruppiert. Drücken Sie die Eingabetaste für das nächste Ergebnis.
+
+Drücken Sie B, um ein Lesezeichen zu setzen. Ein goldenes Band markiert die Seite. Drücken Sie T, um den Inhalt zu öffnen; dort finden Sie auch Ihre Lesezeichen und Markierungen.
+
+Drücken Sie jederzeit ?, um alle Tastenkürzel zu sehen.
+
+# highlights | Markierungen und Notizen
+
+Wählen Sie Text aus, um ihn in einer von vier Farben zu markieren.[^1] Wählen Sie Notiz, um einen Gedanken neben die Stelle zu schreiben. Klicken Sie auf eine Markierung, um ihre Farbe zu ändern oder sie zu löschen.
+
+Öffnen Sie das Menü Mehr und wählen Sie Notizen exportieren. Sie erhalten Markierungen, Notizen und Lesezeichen als eine Markdown-Datei, zum Herunterladen oder zum Kopieren.
+
+Die Tipps zur Suche finden Sie unter [Suche und Lesezeichen](#search).
+
+[^1]: Dies ist eine Fußnote. Fußnoten öffnen sich in einem kleinen Fenster, damit Sie Ihre Stelle behalten.
+
+# translate | Mit Palingo übersetzen
+
+Palingo ist eine eigene Web-App zum Lesen von Büchern in einer anderen Sprache. Sie kann ein ganzes Buch übersetzen und das Original neben der Übersetzung zeigen.
+
+Klicken Sie dazu in der oberen Leiste auf Übersetzen oder [öffnen Sie Palingo](palingo). Palingo öffnet sich in einem neuen Tab, und dort fügen Sie das Buch hinzu. Dieser Reader sendet nichts an Palingo.
+
+Viel Freude beim Lesen.

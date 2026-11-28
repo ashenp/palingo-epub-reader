@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Pembaca EPUB dari Palingo",
+    "description": "Extension name in the store and the browser."
+  },
+  "extDescription": {
+    "message": "Buka buku EPUB langsung di perangkat Anda. Pencarian, penanda, sorotan, ekspor catatan. Tanpa akun, tanpa unggahan.",
+    "description": "Store description, 132 characters maximum."
+  },
+  "menuOpenLink": {
+    "message": "Buka di Pembaca EPUB",
+    "description": "Context menu entry on a link."
+  }
+}

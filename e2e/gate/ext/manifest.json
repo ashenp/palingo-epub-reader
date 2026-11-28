@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "gate",
+  "version": "0.0.1",
+  "permissions": ["storage", "unlimitedStorage", "contextMenus", "declarativeNetRequestWithHostAccess"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "bg.js" },
+  "web_accessible_resources": [{ "resources": ["page.html"], "matches": ["http://*/*", "https://*/*"] }],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' blob: data:; media-src 'self' blob: data:; frame-src 'self' blob:; connect-src 'self' blob: data: http: https: file:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  }
+}

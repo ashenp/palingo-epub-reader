@@ -1,0 +1,38 @@
+title: Bienvenido al Lector EPUB
+cover: Bienvenido al|Lector EPUB
+author: Palingo
+contents: Índice
+
+# reading | Leer
+
+Este libro breve muestra cómo funciona el lector. Todo ocurre en tu dispositivo: tus libros nunca se suben y no necesitas ninguna cuenta.
+
+Para pasar de página, pulsa la flecha izquierda o derecha o la barra espaciadora, o haz clic en el lado izquierdo o derecho de la página. La rueda del ratón o el panel táctil también pasan las páginas.
+
+Abre Aa en la barra superior para cambiar el tema, la fuente, el tamaño del texto, el interlineado y los márgenes. Elige Desplazamiento si prefieres desplazarte por un capítulo. El lector guarda tu posición en cada libro.
+
+# search | Búsqueda y marcadores
+
+Pulsa / o haz clic en la lupa para buscar en todo el libro. Los resultados se agrupan por capítulo. Pulsa Intro para ir al resultado siguiente.
+
+Pulsa B para marcar una página. Una cinta dorada señala la página. Pulsa T para abrir el índice; allí también están tus marcadores y resaltados.
+
+Pulsa ? en cualquier momento para ver todos los atajos de teclado.
+
+# highlights | Resaltados y notas
+
+Selecciona un texto para resaltarlo en uno de cuatro colores.[^1] Elige Nota para escribir una idea junto al pasaje. Haz clic en un resaltado para cambiar su color o eliminarlo.
+
+Abre el menú Más y elige Exportar notas. Obtienes tus resaltados, notas y marcadores en un archivo Markdown, para descargar o copiar.
+
+Para los consejos de búsqueda, vuelve a [Búsqueda y marcadores](#search).
+
+[^1]: Esto es una nota al pie. Las notas al pie se abren en una ventana pequeña para que no pierdas tu posición.
+
+# translate | Traducir con Palingo
+
+Palingo es una aplicación web aparte para leer libros en otro idioma. Puede traducir un libro entero y mostrar el original junto a la traducción.
+
+Para usarla, haz clic en Traducir en la barra superior o [abre Palingo](palingo). Palingo se abre en una pestaña nueva y allí añades el libro. Este lector no envía nada a Palingo.
+
+Que disfrutes de la lectura.

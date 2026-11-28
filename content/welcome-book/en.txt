@@ -1,0 +1,38 @@
+title: Welcome to EPUB Reader
+cover: Welcome to|EPUB Reader
+author: Palingo
+contents: Contents
+
+# reading | Reading
+
+This short book shows how the reader works. Everything happens on your device: your books are never uploaded, and you need no account.
+
+To turn the page, press the left or right arrow key or Space, or click the left or right side of the page. A mouse wheel or a trackpad also turns pages.
+
+Open Aa in the top bar to change the theme, the font, the text size, the line height, and the margins. Choose Scrolled if you prefer to scroll through a chapter. The reader saves your place in each book.
+
+# search | Search and bookmarks
+
+Press / or click the magnifier to search the whole book. The results are grouped by chapter. Press Enter to go to the next result.
+
+Press B to bookmark a page. A gold ribbon marks the page. Press T to open the contents; your bookmarks and highlights are there too.
+
+Press ? at any time to see all keyboard shortcuts.
+
+# highlights | Highlights and notes
+
+Select some text to highlight it in one of four colours.[^1] Choose Note to write a thought next to the passage. Click a highlight to change its colour or to delete it.
+
+Open the More menu and choose Export notes. You get your highlights, notes, and bookmarks as one Markdown file, as a download or as a copy.
+
+For the search tips, go back to [Search and bookmarks](#search).
+
+[^1]: This is a footnote. Footnotes open in a small window, so you keep your place.
+
+# translate | Translate with Palingo
+
+Palingo is a separate web app for reading books in another language. It can translate a whole book and keep the original next to the translation.
+
+To use it, click Translate in the top bar or [open Palingo](palingo). Palingo opens in a new tab, and you add the book there. This reader sends nothing to Palingo.
+
+Enjoy your reading.

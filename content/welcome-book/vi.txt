@@ -1,0 +1,38 @@
+title: Chào mừng đến với Trình đọc EPUB
+cover: Chào mừng đến với|Trình đọc EPUB
+author: Palingo
+contents: Mục lục
+
+# reading | Đọc sách
+
+Cuốn sách ngắn này giới thiệu cách dùng trình đọc. Mọi thứ diễn ra trên thiết bị của bạn: sách không bao giờ được tải lên và bạn không cần tài khoản.
+
+Để lật trang, hãy nhấn phím mũi tên trái, phải hoặc Phím cách, hoặc nhấp vào bên trái hay bên phải trang. Con lăn chuột hoặc bàn di chuột cũng lật trang được.
+
+Mở Aa trên thanh trên cùng để đổi chủ đề, phông chữ, cỡ chữ, giãn dòng và lề. Chọn Cuộn nếu bạn muốn cuộn qua từng chương. Trình đọc lưu vị trí của bạn trong mỗi cuốn sách.
+
+# search | Tìm kiếm và dấu trang
+
+Nhấn / hoặc nhấp vào biểu tượng kính lúp để tìm trong toàn bộ cuốn sách. Kết quả được nhóm theo chương. Nhấn Enter để đến kết quả tiếp theo.
+
+Nhấn B để thêm dấu trang. Trang đó sẽ được gắn dải ruy băng màu vàng. Nhấn T để mở mục lục; dấu trang và đánh dấu của bạn cũng ở đó.
+
+Nhấn ? bất cứ lúc nào để xem tất cả phím tắt.
+
+# highlights | Đánh dấu và ghi chú
+
+Chọn một đoạn văn bản để đánh dấu bằng một trong bốn màu.[^1] Chọn Ghi chú để viết suy nghĩ bên cạnh đoạn đó. Nhấp vào đoạn đánh dấu để đổi màu hoặc xóa.
+
+Mở menu Thêm và chọn Xuất ghi chú. Các đánh dấu, ghi chú và dấu trang sẽ được gộp thành một tệp Markdown để bạn tải xuống hoặc sao chép.
+
+Để xem lại mẹo tìm kiếm, hãy quay lại [Tìm kiếm và dấu trang](#search).
+
+[^1]: Đây là chú thích. Chú thích mở trong cửa sổ nhỏ nên bạn không bị mất vị trí đang đọc.
+
+# translate | Dịch bằng Palingo
+
+Palingo là một ứng dụng web riêng để đọc sách bằng ngôn ngữ khác. Palingo có thể dịch cả cuốn sách và giữ bản gốc bên cạnh bản dịch.
+
+Để sử dụng, hãy nhấp vào Dịch trên thanh trên cùng hoặc [mở Palingo](palingo). Palingo mở trong thẻ mới và bạn thêm sách vào đó. Trình đọc này không gửi gì cho Palingo.
+
+Chúc bạn đọc sách vui vẻ.
